@@ -31,5 +31,5 @@ int main()
 	getRoomInformation(roomCount, totalSqFt, weightedPriceSum);
 	calculateJobCosts(totalSqFt, weightedPriceSum, laborHours, paintCost, laborCost, totalCost, totalGallons);
 	displayPaintJobAmounts(totalSqFt, totalGallons, laborHours, paintCost, laborCost, totalCost);
-    return 0;
+	return 0;
 }
